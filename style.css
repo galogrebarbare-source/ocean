@@ -1,0 +1,250 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+body {
+  font-family: "Outfit", sans-serif;
+  background: #2a2fc9;
+  color: #fff;
+}
+
+.about {
+  position: relative;
+  overflow: hidden;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 60px 0 60px 17%;
+  background-color: #2a2fc9;
+  background-image: url(./images/Image\ \(1\).jpg), linear-gradient(180deg, #3a1fc4 0%, #2a2fc9 55%, #1f8ff0 100%);
+  background-size: cover;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+}
+
+.about__content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 450px;
+}
+
+.about__title {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 800;
+  font-size: 52px;
+  line-height: 1;
+  text-transform: uppercase;
+  margin-bottom: 30px;
+}
+
+.about__text {
+  font-size: 15px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.7);
+  max-width: 380px;
+  margin-bottom: 25px;
+}
+
+.about__label {
+  font-size: 14px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 5px;
+}
+
+.about__address {
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 30px;
+  word-break: break-all;
+}
+
+
+
+.about__fish {
+  position: absolute;
+  z-index: 1;
+  top: 13%;
+  right: 5%;
+  width: 43%;
+  max-width: 720px;
+  height: auto;
+  pointer-events: none;
+  animation: float 5s ease-in-out infinite;
+}
+
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(2, 215px);
+  gap: 20px;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  height: 58px;
+  padding: 0 22px;
+  border: 1px solid #fff;
+  border-radius: 4px;
+  color: #fff;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.btn span {
+  color: #fff;
+}
+
+.btn__icon {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  color: #fff;
+}
+
+.btn--buy {
+  border-color: rgba(255, 255, 255, 0.3);
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.2) 0%, #e8a000 45%, rgba(255, 255, 255, 0.2) 100%);
+}
+
+.btn--buy:hover {
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.3) 0%, #ffb400 45%, rgba(255, 255, 255, 0.3) 100%);
+}
+
+
+
+@media (max-width: 1200px) {
+  .about {
+    padding-left: 8%;
+  }
+
+  .about__fish {
+    width: 40%;
+    right: 2%;
+  }
+}
+
+@media (max-width: 900px) {
+  .about {
+    padding: 50px 6% 420px;
+    align-items: flex-start;
+  }
+
+  .about__title {
+    font-size: 46px;
+  }
+
+  
+  .about__fish {
+    top: auto;
+    bottom: 20px;
+    right: 50%;
+    margin-right: -190px;
+    width: 380px;
+  }
+}
+
+@media (max-width: 600px) {
+  .about {
+    padding: 40px 20px 320px;
+  }
+
+  .about__content {
+    max-width: 100%;
+  }
+
+  .about__title {
+    font-size: 38px;
+    margin-bottom: 20px;
+  }
+
+  .about__text {
+    font-size: 14px;
+    max-width: 100%;
+  }
+
+  .buttons {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .btn {
+    gap: 15px;
+    padding: 0 14px;
+    height: 52px;
+    font-size: 13px;
+  }
+
+  .about__fish {
+    width: 300px;
+    margin-right: -150px;
+    bottom: 10px;
+  }
+}
+
+@media (max-width: 420px) {
+  .about__title {
+    font-size: 32px;
+  }
+
+  .about__address {
+    font-size: 13px;
+  }
+
+  .buttons {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 320px) {
+  .about {
+    padding: 30px 12px 290px;
+  }
+
+  .about__title {
+    font-size: 28px;
+  }
+
+  .about__text {
+    font-size: 13px;
+  }
+
+  .about__label,
+  .about__address {
+    font-size: 12px;
+  }
+
+  .btn {
+    height: 46px;
+    gap: 12px;
+    padding: 0 12px;
+    font-size: 12px;
+  }
+
+  .btn__icon {
+    width: 12px;
+    height: 12px;
+  }
+
+  .about__fish {
+    width: 260px;
+    margin-right: -130px;
+  }
+}
